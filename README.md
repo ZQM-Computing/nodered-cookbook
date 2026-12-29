@@ -48,7 +48,7 @@ python -m unittest discover -s tests
 
 Expected output: the fixture is normalized to two nodes (`http in` and `http response`) and reports `valid: true`; the test also verifies JSON serialization. This does not launch Node-RED, load a flow into an editor, or validate installed nodes or integrations. No credentials, network calls, or upstream binaries are required. The local run creates no external service state.
 
-## Patterns
+## Examples / Patterns
 
 One offline pattern is runnable now. It uses bundled fixture data; no credentials, network calls, or upstream binaries are required.
 
@@ -78,16 +78,6 @@ python -m unittest discover -s tests
 
 The pattern contains original MIT code only; the upstream tool keeps its own license and is not bundled here.
 
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [mosquitto-cookbook](https://github.com/ZQM-Computing/mosquitto-cookbook) — MQTT broker setup, listeners, and pub/sub patterns
-- [prefect-cookbook](https://github.com/ZQM-Computing/prefect-cookbook) — Workflow orchestration, schedules, and deployments
-- [postgis-cookbook](https://github.com/ZQM-Computing/postgis-cookbook) — Spatial indexing, joins & KNN, SRID management, vector tiles
-
 ## Validation
 
 The repository has no GitHub Actions workflow. The standard-library unittest checks the bundled offline fixture's node normalization and JSON serialization. They do not start Node-RED 5.0.9, import a flow, validate editor behavior, test installed nodes, or connect to Postgres/MQTT. Fleet ports and service notes are historical environment observations, not tests of this repository's live integration patterns.
@@ -115,9 +105,19 @@ Node-RED editor/API access and flow credentials require deployment-specific prot
 - **Workflow orchestration:** [Prefect cookbook](https://github.com/ZQM-Computing/prefect-cookbook) documents code-first flows, a distinct approach.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
+## More from this series
+
+- [mosquitto-cookbook](https://github.com/ZQM-Computing/mosquitto-cookbook) — MQTT broker setup, listeners, and pub/sub patterns
+- [prefect-cookbook](https://github.com/ZQM-Computing/prefect-cookbook) — Workflow orchestration, schedules, and deployments
+- [postgis-cookbook](https://github.com/ZQM-Computing/postgis-cookbook) — Spatial indexing, joins & KNN, SRID management, vector tiles
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented fleet snapshot records Node-RED 5.0.9 on Node-1 and Node-3, with different ports; recheck those values before live use. Python's standard library is sufficient for the offline fixture tests. Live-tool patterns remain planned and are not validated by the current test suite.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 
