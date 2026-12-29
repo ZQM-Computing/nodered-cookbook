@@ -21,7 +21,7 @@ A **Node-RED cookbook** for flow-based automation for geospatial and IoT trigger
 
 **What it contributes:** Part of the ZQM Computing geospatial portfolio. The umbrella index for the series is [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks).
 
-**Standing:** This repository is maintained independently. Automated checks cover only the paths and environments configured in its workflows; they do not establish production readiness or operational certification.
+**Standing:** This repository is maintained independently and has no GitHub Actions workflow. The local standard-library tests exercise the bundled offline fixture only; they do not validate a live Node-RED instance, installed nodes, editor behavior, or integrations.
 
 ## Who this is for
 
