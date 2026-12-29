@@ -105,7 +105,7 @@ Node-RED editor/API access and flow credentials require deployment-specific prot
 - **Workflow orchestration:** [Prefect cookbook](https://github.com/ZQM-Computing/prefect-cookbook) documents code-first flows, a distinct approach.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
-## More from this series
+### More from this series
 
 - [mosquitto-cookbook](https://github.com/ZQM-Computing/mosquitto-cookbook) — MQTT broker setup, listeners, and pub/sub patterns
 - [prefect-cookbook](https://github.com/ZQM-Computing/prefect-cookbook) — Workflow orchestration, schedules, and deployments
