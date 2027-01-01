@@ -33,6 +33,8 @@ Engineers who wire sensors, APIs, and databases together as flows.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+See also [Flow design and deployment safety](docs/flow-design-and-deployment-safety.md) for workflow, configuration, validation, and failure-mode guidance.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
